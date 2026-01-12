@@ -1,0 +1,32 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "E-commerce Backend",
+  "main": "server.js",
+  "scripts": {
+    "gateway": "nodemon gateway/server.js",
+    "product": "nodemon services/product-service/server.js",
+    "user": "nodemon services/user-service/server.js",
+    "cart": "nodemon services/cart-service/server.js",
+    "order": "nodemon services/order-service/server.js",
+    "review": "nodemon services/review-service/server.js",
+    "payment": "nodemon services/payment-service/server.js",
+    "dev": "concurrently \"npm run gateway\" \"npm run product\" \"npm run user\" \"npm run cart\" \"npm run order\" \"npm run review\" \"npm run payment\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "bcryptjs": "^3.0.3",
+    "concurrently": "^9.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.2",
+    "nodemon": "^3.1.11"
+  }
+}
